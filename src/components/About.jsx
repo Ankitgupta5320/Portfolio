@@ -8,7 +8,7 @@
   </h2>
 
   <p className="text-muted fs-5">
-    Hi, I'm <strong>Sachin Singh</strong>, a passionate Full Stack Web
+    Hi, I'm <strong>Ankit Gupta</strong>, a passionate Full Stack Web
     Developer with a strong foundation in front-end and back-end
     technologies. I enjoy transforming ideas into responsive,
     user-friendly, and high-performance web applications that deliver
